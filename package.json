@@ -1,0 +1,23 @@
+{
+  "name": "brady",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Practical Task.spec.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sumalathapasupuleti1906-max/playwright-glossary-scraper.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sumalathapasupuleti1906-max/playwright-glossary-scraper/issues"
+  },
+  "homepage": "https://github.com/sumalathapasupuleti1906-max/playwright-glossary-scraper#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.8"
+  }
+}
